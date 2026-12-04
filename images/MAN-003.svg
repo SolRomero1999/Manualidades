@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Llavero tejido de macramé">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F0E6" />
+      <stop offset="100%" stop-color="#EADCCB" />
+    </linearGradient>
+    <linearGradient id="cord" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFE6D8" />
+      <stop offset="50%" stop-color="#FDF9F2" />
+      <stop offset="100%" stop-color="#DDD0BE" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)" />
+  <ellipse cx="300" cy="495" rx="140" ry="22" fill="#C9B7A2" fill-opacity="0.35" />
+
+  <!-- Argolla metálica superior -->
+  <circle cx="300" cy="115" r="36" fill="none" stroke="#B68B4C" stroke-width="12" />
+  <circle cx="300" cy="115" r="36" fill="none" stroke="#E0BE84" stroke-width="4" />
+  <rect x="290" y="146" width="20" height="22" rx="6" fill="#B68B4C" />
+
+  <!-- Cuerpo trenzado de macramé -->
+  <g stroke="#B8A896" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M274 168 C260 190, 340 205, 326 232 C312 258, 260 265, 274 295 C288 322, 340 330, 326 360" fill="none" stroke="url(#cord)" stroke-width="22" stroke-linecap="round" />
+    <path d="M326 168 C340 190, 260 205, 274 232 C288 258, 340 265, 326 295 C312 322, 260 330, 274 360" fill="none" stroke="url(#cord)" stroke-width="22" stroke-linecap="round" />
+  </g>
+
+  <!-- Nudo central en terracota -->
+  <rect x="266" y="246" width="68" height="32" rx="14" fill="#C4684B" />
+  <path d="M270 258 H330 M270 268 H330" stroke="#A64E34" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Nudo inferior -->
+  <rect x="272" y="352" width="56" height="26" rx="12" fill="#D9C8B4" stroke="#B8A896" stroke-width="2" />
+
+  <!-- Flecos artesanales -->
+  <g stroke-linecap="round">
+    <line x1="278" y1="378" x2="262" y2="472" stroke="#E8DCCB" stroke-width="10" />
+    <line x1="292" y1="378" x2="284" y2="482" stroke="#F4ECE0" stroke-width="10" />
+    <line x1="308" y1="378" x2="314" y2="482" stroke="#E8DCCB" stroke-width="10" />
+    <line x1="322" y1="378" x2="338" y2="470" stroke="#DFD0BC" stroke-width="10" />
+    <line x1="300" y1="378" x2="300" y2="486" stroke="#C4684B" stroke-width="8" stroke-opacity="0.7" />
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Portalápices geométrico de cemento">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE6" />
+      <stop offset="100%" stop-color="#E7DDD0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg5)" />
+  <ellipse cx="300" cy="466" rx="145" ry="26" fill="#B8AAA0" fill-opacity="0.35" />
+
+  <!-- Lápices asomando -->
+  <g transform="rotate(-14 255 240)">
+    <rect x="242" y="112" width="22" height="175" rx="3" fill="#D59A5A" />
+    <polygon points="242,112 264,112 253,82" fill="#EBD8BE" />
+    <polygon points="249,92 257,92 253,82" fill="#4A423C" />
+  </g>
+  <g transform="rotate(10 335 235)">
+    <rect x="326" y="102" width="22" height="185" rx="3" fill="#6F8C6C" />
+    <polygon points="326,102 348,102 337,72" fill="#EBD8BE" />
+    <polygon points="333,82 341,82 337,72" fill="#4A423C" />
+  </g>
+
+  <!-- Cuerpo geométrico facetado de cemento -->
+  <polygon points="215,245 300,220 385,245 300,270" fill="#A5A09B" />
+  <polygon points="232,245 300,226 368,245 300,264" fill="#6E6964" />
+
+  <!-- Caras frontales -->
+  <polygon points="215,245 256,262 246,455 205,425" fill="#D9D4CE" />
+  <polygon points="256,262 300,270 300,468 246,455" fill="#C9C3BC" />
+  <polygon points="300,270 344,262 354,455 300,468" fill="#B6B0A9" />
+  <polygon points="344,262 385,245 395,425 354,455" fill="#A59F98" />
+
+  <!-- Detalle pastel geométrico inferior -->
+  <polygon points="246,455 300,468 300,400 250,388" fill="#E2A48E" fill-opacity="0.72" />
+  <polygon points="300,468 354,455 350,388 300,400" fill="#D08C74" fill-opacity="0.72" />
+</svg>

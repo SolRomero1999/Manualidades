@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Manualidad artesanal">
+  <rect width="600" height="600" fill="#F2EAE0" />
+  <circle cx="300" cy="275" r="110" fill="#E6D8C7" />
+  <path d="M300 185 C255 215, 228 258, 228 302 C228 342, 260 372, 300 372 C340 372, 372 342, 372 302 C372 258, 345 215, 300 185 Z" fill="#C4684B" fill-opacity="0.22" stroke="#C4684B" stroke-width="6" stroke-linejoin="round" />
+  <path d="M300 222 V346 M300 282 L332 254 M300 310 L268 282" stroke="#5C7859" stroke-width="6" stroke-linecap="round" />
+  <text x="300" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#6B5E54">Hecho a mano</text>
+</svg>
